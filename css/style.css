@@ -1,0 +1,455 @@
+@import url('https://fonts.googleapis.com/css2?family=Aboreto&family=Bad+Script&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('fontawesome-free-7.1.0-web/css/all.min.css');
+
+:root{/*hace referencia al objeto html, referenciamos los colores*/
+    --color-primary: #FFF58A;
+    --color-secondary: #FFBBE1;
+    --color-accent: #DD7BDF;
+    --color-background: #B3BFFF;
+    --color-blanco: #FFFFFF;
+    --color-negro: #000000;
+    --color-gris-claro: #CCCCCC;
+    --color-gris-oscuro: #333333;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+body{
+    font-family: Urbanist, Arial, Helvetica, sans-serif;
+    margin:0;
+    line-height: 1.25em;
+    font-size: 18px;
+}
+
+figure{
+    margin: 0 0 1rem 0;
+}
+
+p{
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+
+}
+
+h1, h2, h3, h4, h5, h6 {
+    margin:0;
+    line-height: 1.25em;
+    
+}
+
+h1 {
+    font-size: 72px;
+    font-weight: 200;
+    letter-spacing: -3px;
+}
+
+h2 {
+    display: inline-block;
+    font-size: 36px;
+    font-weight: 900;
+    letter-spacing: -2px;
+    text-transform: lowercase;
+    margin-bottom: 1em;
+    color: transparent;
+    position: relative;
+    background-image: linear-gradient(45deg, var(--color-gris-oscuro), var(--color-secondary), var(--color-accent)) ;
+    background-clip: text;
+    -webkit-background-clip: text;
+}
+
+h2::after{
+    content:"";
+    background-color: var(--color-primary);
+    width: 60px;
+    height: 3px;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    
+}
+
+
+h3{
+    font-size: 20px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--color-negro);
+    margin-bottom: 0.5em;
+}
+a{
+    color: var(--color-negro);
+    text-decoration: none;
+}
+a:hover{
+    color: var(--color-negro);
+    text-decoration: line-through;
+}
+
+#top-nav {
+    background-color: var(--color-primary);
+}
+
+#main-header{
+    position: sticky;
+    top:0;
+    background-color: var(--color-blanco);
+    z-index: 1;
+}
+
+#main-header p{
+    margin-bottom: 0;
+
+}
+
+#header-content{
+    display: flex;
+    justify-content: space-between;
+}
+#nosotros h2{
+    color:var(--color-gris-claro);
+}
+
+#aviso{
+    background-image: url("../images/shakira.webp");
+    color: #FFFFFF;
+    background-position: right 8%;
+    background-size: cover;
+    text-shadow: 2px 2px #000000;
+
+}
+#empresa {
+    background-color: var(--color-secondary);
+    color:#333333;
+}
+#empresa figcaption {
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.7) 0%, transparent 40%);
+}
+
+#logo {
+    max-width: 160px;
+}
+
+#nosotros {
+    background-color: var(--color-accent);
+    color: var(--color-blanco)
+}
+#nosotros a {
+    color:var(--color-gris-oscuro);
+}
+
+#nosotros a:hover {
+    color:var(--color-negro);
+}
+
+#noticias {
+    background-color: aqua;
+    color:var(--color-negro)
+}
+#noticias img {
+    border-radius: 8px 8px 144px 8px;
+}
+#noticias img:hover {
+    border-radius: 8px 8px 8px 8px;
+    transition: all .3s ease-in-out;
+}
+#noticias .col {
+    border: solid 1px #DDDDDD;
+    padding-top: 12px;
+    margin-left: 6px;
+    margin-right: 6px;
+    border-radius: 8px;
+    background-color: #F8F8F8;
+    box-shadow: 0 5px 5px rgba(0, 0, 0, 0.1);
+    transition: 0.5s all ease-in-out;
+}
+
+#noticias .col:hover{
+    box-shadow:0 10px 20px rgba(0, 0, 0, 0.2) ;
+    transform: translateY(-6px);
+}
+#historia{
+    background-color: var(--color-primary);
+    color: var(--color-negro)
+}
+
+#video{
+     background: radial-gradient(circle at top right, var(--color-secondary), var(--color-negro));
+
+}
+
+#anuncio{
+    background-image: url(../images/familia.jpg);
+    color: var(--color-blanco);
+    background-size: cover;
+    text-align: right;
+    background-attachment: fixed;
+    text-shadow: 0 0 5px rgba(0, 0, 0, 0.9);
+
+}
+#eventos .col{
+    border: solid 1px #666;
+    padding-top: 12px;
+    margin-left: 6px;
+    margin-right: 6px;
+    box-shadow: 6px 6px;
+    position: relative;
+    
+    
+}
+
+#eventos i {
+    font-size: 3em;
+    color: var(--color-accent);
+    margin-bottom: 1rem;
+}
+.fecha-evento {
+    background-color: var(--color-negro);
+    color: var(--color-blanco);
+    padding: 6px 12px;
+    font-size: 24px;
+    font-weight: 800;
+    position: absolute;
+    top: -20px;
+    right: -8px;
+}
+
+#conferencia{
+    background-color: var(--color-negro);
+    color: var(--color-background)
+}
+#conferencia figure {
+    margin-top: -60px;
+}
+#historia h2::after{
+    background-color: var(--color-negro);
+
+}
+
+#cursos {
+    background-color: var(--color-gris-claro);
+    color:var(--color-gris-oscuro)
+}
+
+#cursos .col {
+    /*border: solid 12px rgb(255, 255, 255, 0.2);*/
+    border: solid 12px transparent;
+    border-image: linear-gradient(45deg, var(--color-gris-oscuro), var(--color-secondary), var(--color-accent)) 1;
+    padding-top: 18px;
+    margin-left: 6px;
+    margin-right: 6px;
+    
+}
+#colaboradores h2::after{
+    left: calc(50% - 30px);
+}
+#colaboradores {
+    text-align: center;
+}
+#colaboradores img {
+    border-radius: 50%;
+    filter: grayscale(1);
+    transition: all ease-in-out .5s;
+    border: dashed 4px var(--color-secondary);
+    padding: 8px;
+}
+
+#colaboradores img:hover{
+    filter: grayscale(0);
+    transform: rotate(15deg);
+
+}
+.container {
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 12px;
+    padding-right: 12px;
+}
+
+.padded{
+    padding-top: 90px;
+    padding-bottom: 90px;
+}
+
+.row{
+    display: flex;
+    margin-left: -12px;
+    margin-right: -12px;
+    
+}
+
+.col{
+    flex-basis: 0;
+    flex-grow:1;
+    padding-left: 12px;
+    padding-right: 12px;
+}
+
+
+
+
+.col-50{
+    flex-basis: 50%;
+    max-width:50%;
+    box-sizing: border-box; 
+}
+
+.coll-66 {
+    flex-basis: 66.67%;
+    max-width: 66.67%;
+}
+#main-footer{
+    background-color: var(--color-negro);
+    color: var(--color-blanco);
+    padding-top: 45px;
+    padding-bottom: 45px;
+}
+
+.img-fluid{
+
+    max-width: 100%;
+    height: auto;
+}
+
+img{
+    display: block;
+    
+}
+.centrado-vertical{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.display-1{
+    font-size: 4rem;
+    letter-spacing: -0.125rem;
+    line-height: 0.9em;
+    font-weight: 200;
+    font-style: italic;
+}
+
+.display-2{
+    font-size: 5rem;
+    line-height: 0.9em;
+    font-weight: 900;
+    color: transparent;
+    -webkit-text-stroke-color: var(--color-accent);
+    -webkit-text-stroke-width: 2px;    
+
+}
+
+.texto-importante {
+    font-weight: 800;
+    color: var(--color-accent);
+
+}
+
+.margin-0{
+    margin-bottom: 0;
+}
+
+.menu{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    
+}
+
+.menu li a{
+    display: block;
+}
+.menu-top li a{
+    padding: 8px 15px;
+    font-size: 0.6em;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+.menu-top li a:hover{
+    background-color: var(--color-secondary);
+    
+}
+
+.menu-main li a{
+    padding: 30px 15px;
+}
+
+.menu-main li a:hover{
+    color: var(--color-negro);
+    background-color: var(--color-background);
+    box-shadow: inset 0 -4px;
+}
+
+.imagen-leyenda {
+    position: relative;
+}
+
+.leyenda {
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.4);
+    color: var(--color-blanco);
+    width: 100%;
+    height: 100%;
+    top: 0;
+    padding: 30px;
+    opacity: 0;
+    transition: .5s ease-in-out all;
+}
+
+.leyenda:hover{
+    opacity: 1;
+}
+.alinear-inferior{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.video-responsive{
+    aspect-ratio: 16 / 9;
+    width: 100%;
+    height: auto;
+}
+
+.form-group {
+    margin-bottom: 5px;
+}
+
+.form-control {
+    width: 100%;
+    border: none;
+    border-bottom: solid 1px var(--color-background);
+    padding: 10px;
+    font: inherit;
+    outline: none;
+}
+
+.form-control:focus{
+    border-bottom-color: var(--color-accent);
+}
+
+.boton-formulario{
+    border: none;
+    padding: 8px 16px;
+    background-color: var(--color-primary);
+    color: var(--color-gris-oscuro);
+    font: inherit;
+    
+}
+
+.boton-formulario:hover{
+    background-color: var(--color-accent);
+    color: var(--color-blanco);
+}
+
+.mapa-cuadrado{
+    aspect-ratio: 2 / 1;
+    width: 100%;
+    height: auto;
+}
